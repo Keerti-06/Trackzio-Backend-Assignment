@@ -1,0 +1,6 @@
+{
+  "delay": 1500,
+  "signal": "SIGTERM",
+  "killTimeout": 5000,
+  "ignore": ["node_modules/**", "package-lock.json"]
+}

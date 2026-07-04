@@ -1,0 +1,7 @@
+const CART_STATUS = {
+  ACTIVE: 'ACTIVE',
+  CHECKED_OUT: 'CHECKED_OUT',
+  EXPIRED: 'EXPIRED',
+};
+
+module.exports = CART_STATUS;
